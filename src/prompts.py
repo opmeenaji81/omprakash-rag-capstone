@@ -33,8 +33,9 @@ Definition: {definition}
 
 Rules:
 - Use ONLY the excerpts. Do not use outside knowledge.
-- If the clause is present, set found=true and copy the exact clause sentence(s) into clause_text.
-- If it is not clearly present, set found=false and leave clause_text empty.
+- Set found=true if ANY excerpt contains a sentence that matches the definition, even partially or if it is a related variant (e.g. a fixed initial term or renewal period counts as lock-in).
+- If found, copy the exact sentence(s) into clause_text.
+- Set found=false only if no excerpt is relevant.
 - explanation: at most 15 words.
 
 Excerpts:
