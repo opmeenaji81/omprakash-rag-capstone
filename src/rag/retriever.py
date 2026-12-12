@@ -6,7 +6,7 @@ from langchain_ollama import OllamaEmbeddings
 from langchain_classic.retrievers import EnsembleRetriever
 from src import config
 
-_embeddings = OllamaEmbeddings(model=config.EMBED_MODEL, base_url=config.OLLAMA_BASE_URL)
+_embeddings = OllamaEmbeddings(model=config.EMBED_MODEL, base_url=config.OLLAMA_BASE_URL, keep_alive = 1800)
 _vectorstore = Chroma(
     collection_name="contracts",
     embedding_function=_embeddings,

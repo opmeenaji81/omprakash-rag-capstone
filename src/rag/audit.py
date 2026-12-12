@@ -16,6 +16,7 @@ _llm = ChatOllama(
     temperature=0,
     reasoning=False,
     num_predict= 150,
+    keep_alive = "30m",
 )
 _chain = ChatPromptTemplate.from_template(prompts.SYSTEM_PROMPT) | _llm.with_structured_output(ClauseResult)
 

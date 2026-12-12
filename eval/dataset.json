@@ -1,0 +1,92 @@
+[
+  {
+    "contract": "contract_01",
+    "clause": "termination",
+    "expected_found": true
+  },
+  {
+    "contract": "contract_01",
+    "clause": "notice",
+    "expected_found": true
+  },
+  {
+    "contract": "contract_01",
+    "clause": "lock_in",
+    "expected_found": true
+  },
+  {
+    "contract": "contract_02",
+    "clause": "termination",
+    "expected_found": false
+  },
+  {
+    "contract": "contract_02",
+    "clause": "notice",
+    "expected_found": true
+  },
+  {
+    "contract": "contract_02",
+    "clause": "lock_in",
+    "expected_found": true
+  },
+  {
+    "contract": "contract_05",
+    "clause": "termination",
+    "expected_found": true
+  },
+  {
+    "contract": "contract_05",
+    "clause": "notice",
+    "expected_found": false
+  },
+  {
+    "contract": "contract_05",
+    "clause": "lock_in",
+    "expected_found": true
+  },
+  {
+    "contract": "contract_09",
+    "clause": "termination",
+    "expected_found": true
+  },
+  {
+    "contract": "contract_09",
+    "clause": "notice",
+    "expected_found": false
+  },
+  {
+    "contract": "contract_09",
+    "clause": "lock_in",
+    "expected_found": true
+  },
+  {
+    "contract": "contract_11",
+    "clause": "termination",
+    "expected_found": false
+  },
+  {
+    "contract": "contract_11",
+    "clause": "notice",
+    "expected_found": true
+  },
+  {
+    "contract": "contract_11",
+    "clause": "lock_in",
+    "expected_found": true
+  },
+  {
+    "contract": "contract_15",
+    "clause": "termination",
+    "expected_found": false
+  },
+  {
+    "contract": "contract_15",
+    "clause": "notice",
+    "expected_found": false
+  },
+  {
+    "contract": "contract_15",
+    "clause": "lock_in",
+    "expected_found": false
+  }
+]
