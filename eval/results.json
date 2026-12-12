@@ -21,7 +21,7 @@
     "contract": "contract_02",
     "clause": "termination",
     "expected_found": false,
-    "got_found": true
+    "got_found": false
   },
   {
     "contract": "contract_02",
@@ -57,7 +57,7 @@
     "contract": "contract_09",
     "clause": "termination",
     "expected_found": true,
-    "got_found": true
+    "got_found": false
   },
   {
     "contract": "contract_09",

@@ -12,7 +12,7 @@ rows = []
 for it in items:
     cfg = {"callbacks": [handler], "metadata": {
         "langfuse_session_id": "eval-v1",
-        "langfuse_tags": ["eval", "prompt-v1", it["contract"], it["clause"]]}}
+        "langfuse_tags": ["eval", "prompt-v2", it["contract"], it["clause"]]}}
     t = time.time()
     res, _ = audit_clause(it["contract"], it["clause"], cfg)
     exp, got = it["expected_found"], res.found

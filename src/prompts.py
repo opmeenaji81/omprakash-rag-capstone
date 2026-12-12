@@ -1,9 +1,9 @@
-PROMPT_VERSION = "v1"
+PROMPT_VERSION = "v2"
 
 CLAUSES = {
     "termination": {
         "name": "Termination for convenience",
-        "definition": "A clause that lets a party end the agreement without cause, usually by giving notice.",
+        "definition": "A clause letting a party end the agreement AT ANY TIME WITHOUT CAUSE by giving notice. Termination for breach, insolvency, or specific events does NOT count.",
         "queries": ["terminate this agreement without cause upon written notice",
                     "termination for convenience"],
     },
@@ -15,7 +15,7 @@ CLAUSES = {
     },
     "lock_in": {
         "name": "Lock-in / minimum commitment",
-        "definition": "A clause that binds a party for a fixed minimum term, automatic renewal, or a minimum purchase or payment commitment.",
+        "definition": "Any sentence stating the length of the initial term, an automatic or optional renewal term, or a minimum purchase, volume, or payment commitment. A simple statement like 'the term is 3 years and renews for 1 year' counts.",
         "queries": ["initial term and automatic renewal",
                     "minimum purchase commitment",
                     "lock-in period"],
